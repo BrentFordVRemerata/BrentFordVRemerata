@@ -1,24 +1,16 @@
-# Hi, I'm Brent Ford V. Remerata
+### Hi, I'm Brent
 
-2nd-Year BSIT student at Quezon City University (Metro Manila, Philippines) focused on **backend systems, relational databases, desktop/cross-platform engineering, and deterministic test-driven tooling**.
+I got into coding through **Minecraft**—realizing you can turn an idea in your head into rules a computer can actually run. I'm a 2nd-year BSIT student at **Quezon City University** in Metro Manila, learning software engineering by building practical offline tools for everyday friction and interactive apps that make hidden CS mechanics visible.
 
-I build local-first applications with explicit domain invariants, automated test suites, and reproducible verification instead of throwaway prototypes.
+#### Shipped & Open Source
+- **[The Last Tea at Tomorrow's End](https://github.com/BrentFordVRemerata/The-Last-Tea)** ([Play Live](https://the-last-tea.vercel.app/) · [v1.0.0 Offline & Demo](https://github.com/BrentFordVRemerata/The-Last-Tea/releases/tag/v1.0.0)) — An illustrated, voiced tic-tac-toe storybook built in TypeScript that shows its live `3×3` array and `O(1)` undo stack so you can *see* why two move histories can end on the same board.
+- **[KitaBiyahe](https://github.com/BrentFordVRemerata/KitaBiyahe)** ([Download Windows / Android v0.4.3+4](https://github.com/BrentFordVRemerata/KitaBiyahe/releases/tag/v0.4.3%2B4)) — An offline-first Flutter shift-earnings and fuel estimator for Filipino motorcycle delivery riders. Uses integer-centavo math and refuses to guess missing expenses as `₱0`.
 
-## Featured 2026 Projects
+#### Selected Academic Builds *(Private Source — Walkthrough on Request)*
+- **Q-Pass** — Campus computer lab check-in kiosk & hardware triage system (JavaFX, PHP SAN-TLS, MariaDB) built with classmates to replace our school's messy paper yellow-pad logbooks.
+- **Remerata OS** — Turned an entire semester of `.NET 9` / VB.NET OOP labs into one retro desktop shell with a 6-stage GDI+ game and an offline/MariaDB To-Do manager.
 
-| Project | What It Solves | Stack | Engineering Proof |
-| :--- | :--- | :--- | :--- |
-| **Q-Pass** *(Private academic repo)* | Computer lab attendance, single-workstation accountability & hardware defect triage (50-terminal lab target) | Java 21 / JavaFX 21, PHP 8.2 (Apache 2.4 SAN-TLS), MariaDB 10.4, Vanilla JS | 16 normalized InnoDB tables (26 FKs, 22 CHECKs), 23 REST routes, RSA-signed config & SHA-256 cert pinning, 90s lease reaper, Maven + Node + Playwright + PHP/Python test suites |
-| **Remerata OS** *(Private academic repo)* | Unified desktop OOP workbench (17 interactive modules, 6-stage GDI+ bullet-hell game, MDI & MariaDB To-Do manager) | VB.NET (`.NET 9.0`, `Option Strict On`), WinForms, GDI+, MariaDB | 209 MSTest suite + GitHub Actions Windows CI, offline/SQL repository interface swap (`ITodoRepository`), 240-bullet object pool, standalone `.exe` Release (`v1.0.0`) |
-| **[The Last Tea at Tomorrow's End](https://github.com/BrentFordVRemerata/The-Last-Tea)** | Interactive DSA storybook teaching why a `3×3` 2D array needs a fixed 9-slot LIFO move stack (`push`/`pop`) for Undo | TypeScript, HTML/CSS, `motion`, Playwright | GitHub Actions CI (`verify.yml`), 12 unit test suites + Playwright browser checks, single-file offline build, roving keyboard/touch accessibility (`320×568`–`1920×1080`) |
-| **[KitaBiyahe](https://github.com/BrentFordVRemerata/KitaBiyahe)** | Offline-first shift earnings & fuel/operating-cost estimator for Filipino motorcycle delivery and ride-hailing riders | Flutter `3.38.3` / Dart `3.10+` (Material 3, Android & Windows) | Integer-centavo math (`null != 0` safety), atomic JSON storage with `.recovery` backup & native share/import, 11 Dart test suites (63 passing tests), verified on Windows 11 & Android |
+#### Tools I've Shipped With
+`TypeScript` · `Flutter / Dart` · `Java / JavaFX` · `VB.NET (.NET 9)` · `PHP` · `MariaDB / SQL` · `Playwright` · `Git & GitHub Actions`
 
-## Core Stack
-- **Languages:** Python, Java, Visual Basic .NET, TypeScript / JavaScript, Dart, SQL
-- **Frameworks & Tooling:** MariaDB / SQLite, JavaFX 21, `.NET 9.0` WinForms, Flutter, PHP 8.2, Playwright, Git, GitHub Actions
-- **Environments:** Windows 11 & Ubuntu Linux
-
-## Current Focus (Dec 2026 – Jan 2027)
-- Hardening SQL & relational modeling fundamentals ahead of **Advanced Database Systems (`IM 101`)**, **Integrative Programming (`IPT 101`)**, and **Networking 2 (`NET 102`)**
-- Building a CLI curriculum & prerequisite DAG tracker in **Python (`sqlite3`, `argparse`, `pytest`) + GitHub Actions CI**
-- Maintaining a Git-synced, File-Over-App Markdown engineering knowledge base across Windows and Ubuntu
+Currently sharpening my **SQL, Python, and systems fundamentals** before 2nd Year, 2nd Semester kicks off.
