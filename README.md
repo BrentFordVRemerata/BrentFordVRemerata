@@ -1,6 +1,6 @@
 ### Hi, I'm Brent
 
-I grew up hooked on games and breaking more than a few computers, a laptop, and phones trying to see how they worked—until **Minecraft** made everything click that I could build my own rules and systems from scratch. I'm a 2nd-year BSIT student at **Quezon City University** in Metro Manila, learning software engineering by building practical offline tools for everyday friction and interactive apps that make hidden CS mechanics visible.
+I grew up hooked on games and breaking more than a few computers, a laptop, and phones trying to see how they worked.. until **Minecraft** made everything click that I could build my own rules and systems from scratch. I'm a 2nd-year BSIT student at **Quezon City University** in Metro Manila, learning software engineering by building practical offline tools for everyday friction and interactive apps that make hidden CS mechanics visible.
 
 #### Shipped & Open Source
 - **[The Last Tea at Tomorrow's End](https://github.com/BrentFordVRemerata/The-Last-Tea)** ([Play Live](https://the-last-tea.vercel.app/) · [v1.0.0 Offline & Demo](https://github.com/BrentFordVRemerata/The-Last-Tea/releases/tag/v1.0.0)) — An illustrated, voiced tic-tac-toe storybook built in TypeScript that shows its live `3×3` array and `O(1)` undo stack so you can *see* why two move histories can end on the same board.
