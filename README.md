@@ -1,6 +1,6 @@
 ### Hi, I'm Brent
 
-I grew up hooked on games and breaking more than a few computers, a laptop, and phones trying to see how they worked.. 
+I grew up hooked on games and breaking more than a few computers, a laptop, and phones trying to see how they worked..  
 Until **Minecraft** made everything click that I could build my own rules and systems from scratch. 
 I'm a 2nd-year BSIT student at **Quezon City University** in Metro Manila, learning software engineering by building practical offline tools for everyday friction and interactive apps that make hidden CS mechanics visible.
 
